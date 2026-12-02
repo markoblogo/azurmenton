@@ -13,6 +13,7 @@ import { placeAnchorId } from "@/lib/search-place-targets";
 import { EventImage } from "@/components/events/EventImage";
 import { AddToCalendar } from "@/components/events/AddToCalendar";
 import { getCalendarData } from "@/lib/event-calendar";
+import { getEventJsonLdDates } from "@/lib/event-structured-data";
 import { PlaceCard } from "@/components/guide/PlaceCard";
 import { JsonLdScript } from "@/components/seo/JsonLd";
 import { Container } from "@/components/ui/Container";
@@ -357,8 +358,7 @@ export default async function EventArticlePage({ params }: PageProps) {
             name: title,
             description,
             url: pageUrl,
-            startDate: calendarData?.timed ? calendarData.start.toISO()! : event.startDate!,
-            endDate: calendarData?.timed ? calendarData.end?.toISO() ?? undefined : event.endDate,
+            ...getEventJsonLdDates(event, calendarData),
             locationName: event.venue?.name ?? event.city ?? event.location,
             locationCity: event.city ?? event.location,
             locationAddress: event.venue?.address,

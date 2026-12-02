@@ -77,7 +77,7 @@
     "leaflet": "^1.9.4",
     "lucide-react": "^1.64.0",
     "luxon": "^3.7.2",
-    "next": "16.4.3",
+    "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-leaflet": "^5.0.0",
@@ -93,7 +93,7 @@
     "@types/react-dom": "^19.3.0",
     "cheerio": "^1.2.0",
     "eslint": "^9.39.5",
-    "eslint-config-next": "16.4.3",
+    "eslint-config-next": "16.4.6",
     "minimatch": "file:tools/minimatch-compat",
     "pagefind": "^1.5.2",
     "tailwindcss": "^4.3.3",
@@ -106,7 +106,7 @@
     },
     "minimatch": "$minimatch",
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.3"
+      "minimatch": "11.0.10"
     },
     "postcss": "^8.5.28"
   }

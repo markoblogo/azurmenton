@@ -5,6 +5,6 @@
   "description": "Development-only legacy callable API for the patched upstream minimatch engine",
   "main": "index.cjs",
   "dependencies": {
-    "minimatch-core": "npm:minimatch@11.0.3"
+    "minimatch-core": "npm:minimatch@11.0.10"
   }
 }

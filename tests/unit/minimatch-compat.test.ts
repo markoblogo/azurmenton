@@ -11,7 +11,7 @@ const importPlugin = require("eslint-plugin-import");
 describe("patched development glob matching", () => {
   it("delegates both callable and named APIs to the fixed upstream engine", () => {
     const core = require("minimatch-core");
-    expect(require("minimatch-core/package.json").version).toBe("11.0.3");
+    expect(require("minimatch-core/package.json").version).toBe("11.0.10");
     expect(matcher).toBe(core.minimatch);
     expect(matcher.minimatch).toBe(matcher);
     expect(matcher.Minimatch).toBe(core.Minimatch);
@@ -61,7 +61,7 @@ describe("patched development glob matching", () => {
     expect(engines.length).toBeGreaterThan(0);
     for (const [, entry] of engines) {
       const pkg = entry as { link?: boolean; version?: string };
-      if (!pkg.link) expect(pkg.version).toBe("11.0.3");
+      if (!pkg.link) expect(pkg.version).toBe("11.0.10");
     }
     expect(lock.packages["tools/minimatch-compat"].dev).toBe(true);
   });
